@@ -1,2 +1,2 @@
-FROM docker.io/httpd
-MAINTAINER vaibhav
+FROM alpine:latest
+CMD ["echo", "Hello From Docker!"]
